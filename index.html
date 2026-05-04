@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Credit Form</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-gray-200 flex items-center justify-center min-h-screen font-sans">
+
+    <form id="scoreForm" class="bg-white w-80 p-8 rounded-xl shadow-lg">
+
+      <h2 class="text-xl font-semibold mb-6 text-center text-gray-800">
+        Credit Eligibility
+      </h2>
+
+      
+      <div class="mb-5">
+        <label for="score" class="block text-sm font-medium text-gray-600 mb-1">
+          Credit Score
+        </label>
+        <input
+          type="text"
+          id="score"
+          class="w-full border border-gray-300 p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400 transition"
+          placeholder="e.g 7"
+        />
+      </div>
+
+      
+      <div class="mb-5">
+        <label for="amount" class="block text-sm font-medium text-gray-600 mb-1">
+          Borrow Amount
+        </label>
+        <input
+          type="text"
+          id="amount"
+          class="w-full border border-gray-300 p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400 transition"
+          placeholder="e.g 5000"
+        />
+      </div>
+
+      
+      <p id="grade" class="text-center text-sm mb-4 font-medium text-gray-700"></p>
+
+      
+      <input
+        type="submit"
+        value="Check Eligibility"
+        class="w-full bg-blue-500 text-white p-3 rounded-lg font-medium hover:bg-blue-600 transition duration-300 cursor-pointer"
+      />
+
+    </form>
+
+    <script src="credit.js"></script>
+
+  </body>
+</html>
